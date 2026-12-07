@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Petjada" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata><name>Boixerol-Puig de sant miquel</name></metadata>
-<wpt lat="42.227146" lon="2.299410"><ele>982</ele><name>Inici</name><sym>Waypoint</sym></wpt>
+<wpt lat="42.227146" lon="2.299410"><ele>982</ele><name>Can Boixerol</name><sym>Waypoint</sym></wpt>
 <wpt lat="42.224215" lon="2.301872"><ele>955</ele><name>P1 Collet del Querós</name><cmt>945 m</cmt><desc>945 m</desc><sym>Waypoint</sym></wpt>
 <wpt lat="42.215197" lon="2.299297"><ele>852</ele><name>P2 Punt de descans</name><cmt>Parada curta: 0 h 52 de marxa des de l&#39;inici</cmt><desc>Parada curta: 0 h 52 de marxa des de l&#39;inici</desc><sym>Waypoint</sym></wpt>
 <wpt lat="42.211482" lon="2.286712"><ele>904</ele><name>P3 Peu de pujada forta</name><cmt>+216 m en 1,3 km (16 %): treure capa, beure i agrupar</cmt><desc>+216 m en 1,3 km (16 %): treure capa, beure i agrupar</desc><sym>Waypoint</sym></wpt>
